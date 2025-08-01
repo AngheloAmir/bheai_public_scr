@@ -1,0 +1,28 @@
+{
+    "theme_color":      "#273339",
+    "background_color": "#273339",
+    "icons": [
+        {
+            "purpose": "maskable",
+            "sizes": "512x512",
+            "src": "icon512_maskable.png",
+            "type": "image/png"
+        },
+        {
+            "purpose": "any",
+            "sizes": "512x512",
+            "src": "icon512_rounded.png",
+            "type": "image/png"
+        }
+    ],
+    "orientation": "portrait",
+    "display": "standalone",
+    "dir": "auto",
+    "lang": "en-US",
+    "name": "BheAI English Center",
+    "short_name": "BheAI",
+    "description": "Practice English Skills with AI",
+    "start_url": "https://amir-bheai-english-center.vercel.app/",
+    "scope": "https://amir-bheai-english-center.vercel.app/",
+    "version": "1.5.1"
+}

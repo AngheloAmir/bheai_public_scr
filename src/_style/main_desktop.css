@@ -1,0 +1,4 @@
+#contentarea {
+    width: 100vw;
+    height: calc(99vh - 64px);
+}
